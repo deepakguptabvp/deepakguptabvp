@@ -1,7 +1,6 @@
 <h1 align="center">👋 Hi, I'm <a href="https://github.com/deepakguptabvp" target="blank">Deepak Gupta</a></h1>
 
-<h3 align="center">Frontend Developer | 3 years of experience |React.js | JavaScript | TypeScript | Tailwind CSS</h3>
-<h4 align="center">Building responsive, user-centric web applications</h4>
+<h3 align="center">Frontend Developer | 3 years of experience | React.js | JavaScript | TypeScript | Tailwind CSS</h3>
 
 <p align="center">
    <a href="https://portfolio-deepak-gupta.vercel.app/" target="_blank">
@@ -24,19 +23,13 @@
 ---
 
 ## About Me
-- 🎯 **Frontend Developer** with 2.9 years of experience in creating and maintaining web applications using React.js, JavaScript, and modern CSS frameworks.
+- 🎯 **Frontend Developer** with 3 years of experience in creating and maintaining web applications using React.js, JavaScript, and modern CSS frameworks.
 - 💻 Currently honing my skills in **Advanced ReactJS** and **Next.js** to deliver high-quality web solutions.
 - 🌍 Passionate about **Problem Solving** and staying ahead with the latest industry trends.
 - 🚀 I enjoy sharing knowledge, contributing to open-source projects, and learning new technologies.
-- 💬 Open to discussions on **ReactJS, JavaScript, and Spring Boot**.
-- 🤝 Actively seeking opportunities in **MERN Stack** and **Frontend Development** roles.
 
 ## Tech Stack
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, Tailwind CSS, Bootstrap
-- **Backend:** Node.js, Express.js, Spring Boot
-- **Databases:** MongoDB, MySQL
-- **Version Control:** Git, GitHub
-- **Tools:** VS Code, Postman
+**HTML | CSS | Javascript | ReactJs | NextJS | Tailwind CSS | NodeJS | MongoDB | Redux |**
 
 ## Featured Projects
 - [**Tune Masters-Academy**](https://tune-masters-academy.vercel.app/):  Built a responsive music learning platform with interactive animations and efficient course navigation, increasing customer engagement by 40%.
