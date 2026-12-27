@@ -56,9 +56,6 @@ I'm a **Frontend Engineer with 3.6 years of professional experience** in buildin
 
 ## 🛠️ Technical Skills
 
-
-## 🛠️ Technical Skills
-
 - **Frontend:** React.js, Next.js, TypeScript, JavaScript (ES6+), Angular, HTML5, CSS3
 - **Architecture & State Management:** Micro Frontends, Redux Toolkit, Context API, Component-Based Architecture
 - **Backend & Database:** Node.js, Express.js, MongoDB, Mongoose, MySQL (Working Knowledge)
@@ -140,15 +137,6 @@ A modern music learning platform featuring responsive interfaces, interactive an
 - Frontend security and accessibility.
 - Scalable full-stack application development.
 - CI/CD and production engineering fundamentals.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deepakguptabvp&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakguptabvp&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
 
 ---
 
