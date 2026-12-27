@@ -54,16 +54,42 @@ I'm a **Frontend Engineer with 3.6 years of professional experience** in buildin
 
 ---
 
+
 ## 🛠️ Technical Skills
 
-- **Frontend:** React.js, Next.js, TypeScript, JavaScript (ES6+), Angular, HTML5, CSS3
-- **Architecture & State Management:** Micro Frontends, Redux Toolkit, Context API, Component-Based Architecture
-- **Backend & Database:** Node.js, Express.js, MongoDB, Mongoose, MySQL (Working Knowledge)
-- **UI & Styling:** Tailwind CSS, shadcn/ui, Framer Motion, Responsive Design
-- **APIs & Authentication:** REST APIs, Axios, React Hook Form, Zod, JWT, Google OAuth 2.0
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,angular,redux,html,css&theme=dark" alt="Frontend Skills" />
+</p>
+
+### Backend & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend Skills" />
+</p>
+
+### UI & Styling
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tailwind,figma&theme=dark" alt="UI and Styling" />
+</p>
+
+**shadcn/ui · Framer Motion · Responsive Design**
+
+### Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vite,webpack,postman,vercel&theme=dark" alt="Developer Tools" />
+</p>
+
+### Additional Expertise
+
+- **Architecture:** Micro Frontends, Component-Based Architecture, Context API
+- **APIs & Forms:** REST APIs, Axios, React Hook Form, Zod
+- **Authentication:** JWT, Google OAuth 2.0, OTP
 - **AI & Integrations:** Gemini API, Gmail API, Nodemailer
-- **Performance & Code Quality:** Core Web Vitals, Lighthouse, SonarQube
-- **Tools & Deployment:** Git, GitHub, Vite, Webpack, Postman, Figma, Vercel
+- **Performance:** Core Web Vitals, Lighthouse, SonarQube
 
 ---
 
